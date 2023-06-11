@@ -2,14 +2,14 @@
 
 [![background_img](https://github.com/gammasoft71/gammasoft71/blob/main/docs/pictures/gammasoft_background.png)](https://gammasoft71.wixsite.com/gammasoft)
 
-# Gammasoft is...
+## Gammasoft is...
 
 * More than thirty years of passion for high technology especially in development (c++, c#, objective-c, ...).
 * Object-oriented programming is more than a mindset.
 
 [![background_img](https://github.com/gammasoft71/gammasoft71/blob/main/docs/pictures/gammasoft.png)](https://github.com/gammasoft71/gammasoft71/blob/main/docs/statistics.md)
 
-# ... also
+## ... also
 
 * The c++ is my favorite language, naturaly followed by c#.
 * I like Apple products for their simplicity of use but I also admire the technologies of Microsoft for their efficiency as for example the .Net Framework.
