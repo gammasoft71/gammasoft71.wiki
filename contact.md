@@ -1,4 +1,4 @@
-| [Home](home) | [Libraries](libraries) | [examples](examples) | [Projects](https://sourceforge.net/u/gammasoft71) | [Contact](contact) | [Website](https://gammasoft71.wixsite.com/gammasoft) |
+| [Home](home) | [Libraries](libraries) | [examples](examples) | [Projects](https://sourceforge.net/u/gammasoft71)  |  [Statistics](statistics) | [Contact](contact) | [Website](https://gammasoft71.wixsite.com/gammasoft) |
 
 # Contact
 
