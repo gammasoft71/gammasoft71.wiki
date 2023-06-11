@@ -1,7 +1,5 @@
 | [Home](home) | [Libraries](libraries) | [examples](examples) | [Projects](https://sourceforge.net/u/gammasoft71)  |  [Statistics](statistics) | [Contact](contact) | [Website](https://gammasoft71.wixsite.com/gammasoft) |
 
-# Libraries
-
 |                                                                                                                                                           | Project                                                                       | Brief                                                                                                                   |
 |-----------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------|
 | [![](https://github.com/gammasoft71/gammasoft71/blob/main/docs/pictures/xtd.png)](https://github.com/gammasoft71/xtd//tree/master/README.md)              | [xtd](https://github.com/gammasoft71/xtd/tree/master/README.md)               | Modern c++17/20 framework to create console, GUI and unit tests applications on Windows, macOS, Linux, iOS and android. |
