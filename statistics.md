@@ -10,7 +10,7 @@
 
 ## Commits
 
-[![Commits](http://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=gammasoft71&theme=transparent&hide_title=true)](statistics)
+[![Commits](http://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=gammasoft71&theme=transparent&hide_title=true&utcOffset={utcOffset})](statistics)
 
 ## Top languages
 
