@@ -48,12 +48,4 @@
 
 ## Examples star history
 
-## Star History
-
-<a href="https://star-history.com/#gammasoft71/Examples_wxWidgets&gammasoft71/Examples_Qt&gammasoft71/Examples_Cocoa&gammasoft71/Examples_Win32&gammasoft71/Examples_Gtkmm&gammasoft71/Examples_FLTK&gammasoft71/Examples_Gtk&gammasoft71/Examples_CSharp&gammasoft71/Examples_Python&Date">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=gammasoft71/Examples_wxWidgets,gammasoft71/Examples_Qt,gammasoft71/Examples_Cocoa,gammasoft71/Examples_Win32,gammasoft71/Examples_Gtkmm,gammasoft71/Examples_FLTK,gammasoft71/Examples_Gtk,gammasoft71/Examples_CSharp,gammasoft71/Examples_Python&type=Date&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=gammasoft71/Examples_wxWidgets,gammasoft71/Examples_Qt,gammasoft71/Examples_Cocoa,gammasoft71/Examples_Win32,gammasoft71/Examples_Gtkmm,gammasoft71/Examples_FLTK,gammasoft71/Examples_Gtk,gammasoft71/Examples_CSharp,gammasoft71/Examples_Python&type=Date" />
-    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=gammasoft71/Examples_wxWidgets,gammasoft71/Examples_Qt,gammasoft71/Examples_Cocoa,gammasoft71/Examples_Win32,gammasoft71/Examples_Gtkmm,gammasoft71/Examples_FLTK,gammasoft71/Examples_Gtk,gammasoft71/Examples_CSharp,gammasoft71/Examples_Python&type=Date" />
-  </picture>
-</a>
+[![Star History Chart](https://api.star-history.com/svg?repos=gammasoft71/Examples_wxWidgets,gammasoft71/Examples_Qt,gammasoft71/Examples_Cocoa,gammasoft71/Examples_Win32,gammasoft71/Examples_Gtkmm,gammasoft71/Examples_FLTK,gammasoft71/Examples_Gtk,gammasoft71/Examples_CSharp,gammasoft71/Examples_Python&type=Date)](https://star-history.com/#gammasoft71/Examples_wxWidgets&gammasoft71/Examples_Qt&gammasoft71/Examples_Cocoa&gammasoft71/Examples_Win32&gammasoft71/Examples_Gtkmm&gammasoft71/Examples_FLTK&gammasoft71/Examples_Gtk&gammasoft71/Examples_CSharp&gammasoft71/Examples_Python&Date)
