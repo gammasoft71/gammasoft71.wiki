@@ -38,8 +38,6 @@
 
 ## Star History
 
-### xtd
-
 <a href="https://star-history.com/#gammasoft71/xtd&Date">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=gammasoft71/xtd&type=Date&theme=dark" />
@@ -48,6 +46,4 @@
   </picture>
 </a>
 
-### Examples
-
-[![Star History Chart](https://api.star-history.com/svg?repos=gammasoft71/Examples_wxWidgets,gammasoft71/Examples_Qt,gammasoft71/Examples_Cocoa,gammasoft71/Examples_Win32,gammasoft71/Examples_Gtkmm,gammasoft71/Examples_FLTK,gammasoft71/Examples_Gtk,gammasoft71/Examples_CSharp,gammasoft71/Examples_Python&type=Date)](https://star-history.com/#gammasoft71/Examples_wxWidgets&gammasoft71/Examples_Qt&gammasoft71/Examples_Cocoa&gammasoft71/Examples_Win32&gammasoft71/Examples_Gtkmm&gammasoft71/Examples_FLTK&gammasoft71/Examples_Gtk&gammasoft71/Examples_CSharp&gammasoft71/Examples_Python&Date)
+[//]: <> ([![Star History Chart](https://api.star-history.com/svg?repos=gammasoft71/xtd,gammasoft71/Examples_wxWidgets,gammasoft71/Examples_Qt,gammasoft71/Examples_Cocoa,gammasoft71/Examples_Win32,gammasoft71/Examples_Gtkmm,gammasoft71/Examples_FLTK,gammasoft71/properties,gammasoft71/tunit,gammasoft71/Examples_Gtk,gammasoft71/delegates,gammasoft71/Examples_CSharp,gammasoft71/Examples_Python&type=Date)](https://star-history.com/#gammasoft71/xtd&gammasoft71/Examples_wxWidgets&gammasoft71/Examples_Qt&gammasoft71/Examples_Cocoa&gammasoft71/Examples_Win32&gammasoft71/Examples_Gtkmm&gammasoft71/Examples_FLTK&gammasoft71/properties&gammasoft71/tunit&gammasoft71/Examples_Gtk&gammasoft71/delegates&gammasoft71/Examples_CSharp&gammasoft71/Examples_Python&Date))
