@@ -1,4 +1,4 @@
-| [Home](home) | [Libraries](libraries) | [examples](examples) | [Projects](https://sourceforge.net/u/gammasoft71) |  [Statistics](statistics) | [Contact](contact) | [Website](https://gammasoft71.wixsite.com/gammasoft) |
+| [Home](home) | [Libraries](libraries) | [examples](examples) | [Projects](https://sourceforge.net/u/gammasoft71) |  [Statistics](statistics) | [Contact](contact) | [Website](https://gammasoft71.github.io) |
 
 [![background_img](https://github.com/gammasoft71/gammasoft71/blob/main/docs/pictures/gammasoft_background.png)](https://gammasoft71.wixsite.com/gammasoft)
 
