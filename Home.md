@@ -9,7 +9,7 @@
 * More than thirty years of passion for high technology especially in development (c++, c#, objective-c, ...).
 * Object-oriented programming is more than a mindset.
 
-[![background_img](https://github.com/gammasoft71/gammasoft71/blob/main/docs/pictures/gammasoft.png)](https://gammasoft71.wixsite.com/gammasoft)
+[![background_img](https://github.com/gammasoft71/gammasoft71/blob/main/docs/pictures/gammasoft.png)](https://gammasoft71.github.io)
 
 ## ... also
 
